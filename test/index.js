@@ -11,6 +11,13 @@ var test = require('tape')
 
 test('string should be iterable', function (t) {
   t.equal(isIterable('hello world'), true)
+  t.equal(isIterable(''), true)
+  t.end()
+})
+
+test('null and undefined should not be iterable', function (t) {
+  t.equal(isIterable(null), false)
+  t.equal(isIterable(undefined), false)
   t.end()
 })
 
